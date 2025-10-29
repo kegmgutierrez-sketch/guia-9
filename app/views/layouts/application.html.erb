@@ -11,9 +11,7 @@
     <%= stylesheet_link_tag 'application', media: 'all',
                             'data-turbolinks-track': 'reload' %>
     
-    <%# 2. ELIMINADO: Se quita el tag JavaScript de la guía que causaba conflictos con Sprockets. %>
-    
-    <%# 3. Renderiza el partial _shim.html.erb [cite: 30] %>
+    <%# 3. Renderiza el partial _shim.html.erb %>
     <%= render 'layouts/shim' %>
     
     <%# Opcional: Para el favicon o estilos específicos en el head %>
@@ -23,13 +21,13 @@
   </head>
 
   <body>
-    <%# 4. Renderiza el partial _header.html.erb [cite: 33] %>
+    <%# 4. Renderiza el partial _header.html.erb %>
     <%= render 'layouts/header' %>
     
-    <%# 5. Contenedor principal de Bootstrap [cite: 34] %>
+    <%# 5. Contenedor principal de Bootstrap %>
     <div class="container">
         
-        <%# Mensajes flash (Basado en tu código anterior) %>
+        <%# Mensajes flash (Adaptado de tu código anterior) %>
         <% if notice %>
             <p class="alert alert-info"><%= notice %></p>
         <% end %>
@@ -37,12 +35,15 @@
             <p class="alert alert-danger"><%= alert %></p>
         <% end %>
         
-        <%# 6. Contenido específico de la vista [cite: 35] %>
+        <%# 6. Contenido específico de la vista %>
         <%= yield %>
-    </div>
-    
-    <%# 7. Renderiza el partial _footer.html.erb [cite: 36] %>
+    </div> <%# Cierre del div.container %>
+
+    <%# CLAVE: Limpieza de flotantes del logo antes del footer %>
+    <div class="clearfix"></div>
+
+    <%# 7. Renderiza el partial _footer.html.erb %>
     <%= render 'layouts/footer' %>
-    
+
   </body>
 </html>

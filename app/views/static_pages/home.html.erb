@@ -7,5 +7,7 @@
   </h2>
   <%= link_to "Google", '#', class: "btn btn-lg btn-primary" %>
 </div>
-<%= link_to image_tag("rails.png", alt: "Rails logo"),
+
+<%# La clase que faltaba en tu estructura simple %>
+<%= link_to image_tag("rails.png", alt: "Rails logo", class: "img-responsive"),
   'http://rubyonrails.org/' %>
