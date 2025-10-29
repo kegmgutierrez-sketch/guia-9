@@ -5,9 +5,11 @@
   </small>
   <nav>
     <ul>
-      <li><%= link_to "About", '#' %></li>
-      <li><%= link_to "Contact", '#' %></li>  
+      <%# Usamos about_path para About %>
+      <li><%= link_to "About", about_path %></li>
       <li><a href="http://news.railstutorial.org/">News</a></li>
+      <%# Usamos contact_path para Contact %>
+      <li><%= link_to "Contact", contact_path %></li>
     </ul>
   </nav>
 </footer>

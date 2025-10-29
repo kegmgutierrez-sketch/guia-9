@@ -1,12 +1,15 @@
-<%# app/views/layouts/_header.html.erb - Código de Guía 9 %>
 <header class="navbar navbar-fixed-top navbar-inverse">
   <div class="container">
-    <%= link_to "sample app", '#', id: "logo" %>
+    <%# Usamos root_path para el logo %>
+    <%= link_to "sample app", root_path, id: "logo" %> 
     <nav>
       <ul class="nav navbar-nav navbar-right">
-        <li><%= link_to "Home", '#' %></li>
-        <li><%= link_to "Help", '#' %></li>
-        <li><%= link_to "Contact", '#' %></li>
+        <%# Usamos root_path para Home %>
+        <li><%= link_to "Home", root_path %></li>
+        <%# Usamos help_path para Help %>
+        <li><%= link_to "Help", help_path %></li>
+        <%# Usamos contact_path para Contact %>
+        <li><%= link_to "Contact", contact_path %></li>
       </ul>
     </nav>
   </div>
