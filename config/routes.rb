@@ -1,14 +1,12 @@
 Rails.application.routes.draw do
-  # Define la ruta raíz para que el sitio web cargue la página 'home' 
-  # cuando visitas http://localhost:3000/
-  root 'static_pages#home' 
-  
-  # Rutas estáticas de la Guía 8
-  get 'static_pages/home'
-  get 'static_pages/help'
-  get 'static_pages/about' 
-  get 'static_pages/contact' 
+  # 1. RUTA RAÍZ (root_path)
+  root 'static_pages#home'
 
-  # Health Check (viene por defecto en Rails 8)
+  # 2. RUTAS CON NOMBRE (Punto 7.1)
+  get '/help',    to: 'static_pages#help'    # Crea help_path
+  get '/about',   to: 'static_pages#about'   # Crea about_path
+  get '/contact', to: 'static_pages#contact' # Crea contact_path
+
+  # Health Check
   get "up" => "rails/health#show", as: :rails_health_check
 end
