@@ -1,0 +1,23 @@
+// app/assets/stylesheets/custom.scss
+
+@import "bootstrap-sprockets";
+@import "bootstrap";
+
+/* 5.3: CSS Básico */
+
+body {
+    padding-top: 60px; /* ¡Ahora está dentro de body! */
+}
+section {
+    overflow: auto;
+}
+textarea {
+    resize: vertical;
+}
+
+.center {
+    text-align: center;
+}
+.center h1 {
+    margin-bottom: 10px;
+}

@@ -1,0 +1,17 @@
+<%# app/views/layouts/_flash_messages.html.erb %>
+
+<% flash.each do |msg_type, msg| %>
+  <%# Traduce los tipos de Devise a clases de estilo comunes %>
+  <% class_name = case msg_type.to_s %>
+    <% when 'notice' then 'alert-success' %>
+    <% when 'alert' then 'alert-warning' %>
+    <% when 'error' then 'alert-danger' %>
+    <% else 'alert-info' %>
+  <% end %>
+
+  <div class="alert <%= class_name %> alert-dismissible fade show" role="alert">
+    <%= msg %>
+    <%# Botón de cierre (asumiendo que usarás Bootstrap o similar) %>
+    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+  </div>
+<% end %>
