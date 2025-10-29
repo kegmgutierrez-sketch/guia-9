@@ -22,7 +22,7 @@ gem "jbuilder"
 gem 'sprockets-rails', '~> 3.4'
 gem 'sprockets', '~> 4.1'
 gem 'sassc-rails'
-gem 'bootstrap-sass', '3.3.7'
+gem 'bootstrap-sass', '3.4.1'
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
 gem "tzinfo-data", platforms: %i[ windows jruby ]
